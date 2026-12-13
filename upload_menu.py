@@ -92,6 +92,15 @@ MENU_ITEMS = {
         "Espresso Shot": 69.00,
         "Hard Coffee": 79.00,
     },
+    "Coffee": {
+        "Kopi Luwak": 199.00,
+    },
+    "Packed Items": {
+        "Masala Cold Drink": 59.00,
+        "Plain Cold Drink (Maaza, Sprite)": 49.00,
+        "Mix Lemon Cold Drink": 79.00,
+        "Pack Your Bag": 129.00,
+    },
     "Premium Tea": {
         "Green Tea": 59.00,
         "Masala Tea": 49.00,
@@ -109,7 +118,7 @@ new_menu_items = [
         "name": item_name,
         "category": category,
         "price": price,
-        "stock": 50,
+        "stock": 200,
     }
     for category, items in MENU_ITEMS.items()
     for item_name, price in items.items()

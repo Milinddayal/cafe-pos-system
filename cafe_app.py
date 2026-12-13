@@ -112,6 +112,9 @@ def get_smart_icon(category_name):
         "Pasta & Soup": "🍝",
         "Local Bites": "🍛",
         "Premium Tea": "🍵",
+        "Coffee": "☕",
+        "Cold Coffee": "🧊",
+        "Packed Items": "🥤",
         "Warm Coffee": "☕",
         "Cold Brews": "🧊",
         "Mocktails": "🍹",
@@ -271,6 +274,7 @@ def fetch_fallback_menu():
         "Barista Aroma Intenso": {"category": "Coffee", "price": 89.00, "stock": 200},
         "Chocolate Coffee": {"category": "Coffee", "price": 89.00, "stock": 200},
         "Espresso": {"category": "Coffee", "price": 79.00, "stock": 200},
+        "Kopi Luwak": {"category": "Coffee", "price": 199.00, "stock": 200},
         
         # --- Cold Coffee Section ---
         "Cold Coffee": {"category": "Cold Coffee", "price": 99.00, "stock": 200},
@@ -285,6 +289,10 @@ def fetch_fallback_menu():
         "Cold Drink Can (Custom MRP)": {"category": "Packed Items", "price": 40.00, "stock": 200},
         "Cold Drink Bottle (Custom MRP)": {"category": "Packed Items", "price": 20.00, "stock": 200},
         "Drink Can": {"category": "Packed Items", "price": 35.00, "stock": 200},
+        "Masala Cold Drink": {"category": "Packed Items", "price": 59.00, "stock": 200},
+        "Plain Cold Drink (Maaza, Sprite)": {"category": "Packed Items", "price": 49.00, "stock": 200},
+        "Mix Lemon Cold Drink": {"category": "Packed Items", "price": 79.00, "stock": 200},
+        "Pack Your Bag": {"category": "Packed Items", "price": 129.00, "stock": 200},
         "Token 1": {"category": "Tokens", "price": 20.00, "stock": 200},
         "Token 2 (₹30)": {"category": "Tokens", "price": 30.00, "stock": 200},
         "Token 2 (₹40)": {"category": "Tokens", "price": 40.00, "stock": 200}
