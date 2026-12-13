@@ -200,6 +200,7 @@ def fetch_fallback_menu():
         "Masala Tea": {"category": "Tea", "price": 59.00, "stock": 200},
         "Ice Tea": {"category": "Tea", "price": 79.00, "stock": 200},
         "Green Tea": {"category": "Tea", "price": 59.00, "stock": 200},
+        "Lime Tea": {"category": "Tea", "price": 39.00, "stock": 500},
         
         # --- Pasta, Maggiee & Ramen ---
         "White Sauce Pasta": {"category": "Pasta", "price": 189.00, "stock": 200},
@@ -234,6 +235,7 @@ def fetch_fallback_menu():
         "Strawberry Crush": {"category": "Mocktails", "price": 149.00, "stock": 200},
         "Blueberry Crush": {"category": "Mocktails", "price": 149.00, "stock": 200},
         "Black Call the Khatta": {"category": "Mocktails", "price": 149.00, "stock": 200},
+        "Fresh Lime Soda": {"category": "Mocktails", "price": 109.00, "stock": 500},
         # --- Pastry Section ---
         "Pineapple Pastry": {"category": "Pastry Section", "price": 59.00, "stock": 200},
         "Black Forest Pastry": {"category": "Pastry Section", "price": 59.00, "stock": 200},
