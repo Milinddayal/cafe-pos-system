@@ -181,9 +181,9 @@ def fetch_fallback_menu():
         "Bread Roll": {"category": "Snacks", "price": 119.00, "stock": 200},
         
         # --- Rolls Section ---
-        "Veg Roll": {"category": "Rolls", "price": 89.00, "stock": 200},
-        "Paneer Roll": {"category": "Rolls", "price": 119.00, "stock": 200},
-        "Veg Schezwan Paneer Roll": {"category": "Rolls", "price": 149.00, "stock": 200},
+        "Veg Roll": {"category": "Rolls", "price": 129.00, "stock": 200},
+        "Paneer Roll": {"category": "Rolls", "price": 149.00, "stock": 200},
+        "Veg Schezwan Paneer Roll": {"category": "Rolls", "price": 169.00, "stock": 200},
         
         # --- French Fries Section ---
         "Fries": {"category": "French Fries", "price": 99.00, "stock": 200},
