@@ -167,6 +167,10 @@ def fetch_fallback_menu():
         "Paneer Manchurian": {"category": "Starters", "price": 219.00, "stock": 200},
         "Potato Cheese Ball": {"category": "Starters", "price": 199.00, "stock": 200},
         "Paneer Honey Chilli": {"category": "Starters", "price": 229.00, "stock": 200},
+        "Special Veg Bullet": {"category": "Starters", "price": 199.00, "stock": 500},
+        "Onion Pakoda": {"category": "Starters", "price": 129.00, "stock": 500},
+        "Paneer Popcorn": {"category": "Starters", "price": 189.00, "stock": 500},
+        "Pepper Paneer": {"category": "Starters", "price": 229.00, "stock": 500},
 
         # --- Meals Section ---
         "Protein Oats Meal": {"category": "Meals", "price": 299.00, "stock": 200},
