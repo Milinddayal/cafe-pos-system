@@ -155,6 +155,9 @@ def fetch_fallback_menu():
         "Mix Noodles": {"category": "Hakka Noodles", "price": 219.00, "stock": 200},
         
         # --- Starters Section ---
+        "Lemon Paneer": {"category": "Starters", "price": 229.00, "stock": 500},
+        "Veg Lollipop": {"category": "Starters", "price": 199.00, "stock": 500},
+        "Veg Pakoda": {"category": "Starters", "price": 179.00, "stock": 500},
         "Chilli Paneer Dry": {"category": "Starters", "price": 189.00, "stock": 200},
         "Paneer 65": {"category": "Starters", "price": 199.00, "stock": 200},
         "Mushroom Chilli Dry": {"category": "Starters", "price": 189.00, "stock": 200},
