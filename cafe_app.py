@@ -304,7 +304,10 @@ def fetch_fallback_menu():
         "Pack Your Bag": {"category": "Packed Items", "price": 129.00, "stock": 200},
         "Token 1": {"category": "Tokens", "price": 20.00, "stock": 200},
         "Token 2 (₹30)": {"category": "Tokens", "price": 30.00, "stock": 200},
-        "Token 2 (₹40)": {"category": "Tokens", "price": 40.00, "stock": 200}
+        "Token 2 (₹40)": {"category": "Tokens", "price": 40.00, "stock": 200},
+
+        # --- Bring Your Own Bag Section ---
+        "Bring Your Own Bag": {"category": "Bring Your Own Bag", "price": 169.00, "stock": 500}
     }
 
 def fetch_live_menu(sb: Client):
