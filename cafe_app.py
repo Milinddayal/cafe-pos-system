@@ -280,7 +280,7 @@ def fetch_fallback_menu():
         # --- Coffee Section ---
         "Hot Coffee": {"category": "Coffee", "price": 59.00, "stock": 200},
         "Lavazza Gusto": {"category": "Coffee", "price": 89.00, "stock": 200},
-        "Barista Aroma Intenso": {"category": "Coffee", "price": 89.00, "stock": 200},
+        "Barista Aroma Intenso": {"category": "Coffee", "price": 119.00, "stock": 200},
         "Chocolate Coffee": {"category": "Coffee", "price": 89.00, "stock": 200},
         "Espresso": {"category": "Coffee", "price": 79.00, "stock": 200},
         "Kopi Luwak": {"category": "Coffee", "price": 199.00, "stock": 200},
