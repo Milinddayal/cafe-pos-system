@@ -107,6 +107,7 @@ def get_smart_icon(category_name):
     icons = {
         "Gelato Amor": "🍨",
         "Premium Shakes": "🥤",
+        "Matcha": "🍵",
         "Sandwiches": "🥪",
         "French Fries": "🍟",
         "Pasta & Soup": "🍝",
@@ -292,6 +293,10 @@ def fetch_fallback_menu():
         "Chocolate Coffee (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
         "Lavazza Gusto (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
         "Barista Aroma Intenso (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
+
+        # --- Matcha Section ---
+        "Chocolate Matcha": {"category": "Matcha", "price": 319.00, "stock": 500},
+        "Chocolate Espresso Matcha": {"category": "Matcha", "price": 349.00, "stock": 500},
         
         # --- Packed Items & Tokens ---
         "Water Bottle (Custom MRP)": {"category": "Packed Items", "price": 20.00, "stock": 200},
