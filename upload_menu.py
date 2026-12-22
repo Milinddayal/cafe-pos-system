@@ -92,6 +92,9 @@ MENU_ITEMS = {
         "Espresso Shot": 69.00,
         "Hard Coffee": 79.00,
     },
+    "Hot Chocolate": {
+        "Hot Chocolate": 200.00,
+    },
     "Matcha": {
         "Chocolate Matcha": 319.00,
         "Chocolate Espresso Matcha": 349.00,

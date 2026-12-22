@@ -115,6 +115,7 @@ def get_smart_icon(category_name):
         "Premium Tea": "🍵",
         "Coffee": "☕",
         "Cold Coffee": "🧊",
+        "Hot Chocolate": "🍫",
         "Packed Items": "🥤",
         "Warm Coffee": "☕",
         "Cold Brews": "🧊",
@@ -293,6 +294,9 @@ def fetch_fallback_menu():
         "Chocolate Coffee (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
         "Lavazza Gusto (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
         "Barista Aroma Intenso (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
+
+        # --- Hot Chocolate Section ---
+        "Hot Chocolate": {"category": "Hot Chocolate", "price": 200.00, "stock": 500},
 
         # --- Matcha Section ---
         "Chocolate Matcha": {"category": "Matcha", "price": 319.00, "stock": 500},
