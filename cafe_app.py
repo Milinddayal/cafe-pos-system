@@ -300,7 +300,7 @@ def fetch_fallback_menu():
         
         # --- Packed Items & Tokens ---
         "Water Bottle (Custom MRP)": {"category": "Packed Items", "price": 20.00, "stock": 200},
-        "Cold Drink Can (Custom MRP)": {"category": "Packed Items", "price": 40.00, "stock": 200},
+        "Cold Drink Can (Custom MRP)": {"category": "Packed Items", "price": 35.00, "stock": 200},
         "Cold Drink Bottle (Custom MRP)": {"category": "Packed Items", "price": 20.00, "stock": 200},
         "Drink Can": {"category": "Packed Items", "price": 35.00, "stock": 200},
         "Masala Cold Drink": {"category": "Packed Items", "price": 59.00, "stock": 200},
