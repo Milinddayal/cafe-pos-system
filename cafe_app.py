@@ -315,15 +315,21 @@ def fetch_fallback_menu():
         "Bring Your Own Bag": {"category": "Bring Your Own Bag", "price": 169.00, "stock": 500}
     }
 
+def apply_non_coffee_price_increase(menu):
+    for item in menu.values():
+        if item["category"].lower() != "coffee":
+            item["price"] += 10.00
+    return menu
+
 def fetch_live_menu(sb: Client):
     try:
         menu_items = fetch_menu_items(sb)
     except Exception as e:
         st.error(f"Error loading menu from Supabase: {e}")
-        return fetch_fallback_menu()
+        return apply_non_coffee_price_increase(fetch_fallback_menu())
 
     if not menu_items:
-        return fetch_fallback_menu()
+        return apply_non_coffee_price_increase(fetch_fallback_menu())
 
     live_menu = {}
     for item in menu_items:
@@ -335,7 +341,7 @@ def fetch_live_menu(sb: Client):
             "stock": int(item.get("stock") or 0),
             "icon": item.get("icon") or get_smart_icon(category)
         }
-    return live_menu
+    return apply_non_coffee_price_increase(live_menu)
 
 
 current_menu = fetch_live_menu(supabase)
