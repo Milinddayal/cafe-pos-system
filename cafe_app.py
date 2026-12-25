@@ -334,7 +334,9 @@ def fetch_live_menu(sb: Client):
     if not menu_items:
         return fetch_fallback_menu()
 
-    live_menu = {}
+    # Start with the complete fallback menu so newly hardcoded sections remain
+    # visible while Supabase is missing or not yet synchronized.
+    live_menu = fetch_fallback_menu()
     for item in menu_items:
         item_name = item["name"]
         category = item.get("category") or "Uncategorized"
@@ -1394,7 +1396,10 @@ elif st.session_state.active_portal == "🍽️ Menu Display Screen":
     else:
         st.title("*Green Fusion - Live Digital Menu*")
     
-    categories = ["All Items", "Burgers", "Sides", "Snacks", "Beverages", "Desserts"]
+    categories = ["All Items"] + sorted({
+        data["category"] for data in current_menu.values()
+        if data.get("category")
+    })
     selected_cat = st.selectbox("Filter Category", categories)
     
     st.divider()
