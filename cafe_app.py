@@ -311,7 +311,6 @@ def fetch_fallback_menu():
         "Masala Cold Drink": {"category": "Packed Items", "price": 59.00, "stock": 200},
         "Plain Cold Drink (Maaza, Sprite)": {"category": "Packed Items", "price": 49.00, "stock": 200},
         "Mix Lemon Cold Drink": {"category": "Packed Items", "price": 79.00, "stock": 200},
-        "Pack Your Bag": {"category": "Packed Items", "price": 129.00, "stock": 200},
         "Token 1": {"category": "Tokens", "price": 20.00, "stock": 200},
         "Token 2 (₹30)": {"category": "Tokens", "price": 30.00, "stock": 200},
         "Token 2 (₹40)": {"category": "Tokens", "price": 40.00, "stock": 200},
