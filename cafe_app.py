@@ -300,8 +300,8 @@ def fetch_fallback_menu():
         "Hot Chocolate": {"category": "Hot Chocolate", "price": 200.00, "stock": 500},
 
         # --- Matcha Section ---
-        "Chocolate Matcha": {"category": "Matcha", "price": 319.00, "stock": 500},
-        "Chocolate Espresso Matcha": {"category": "Matcha", "price": 349.00, "stock": 500},
+        "Chocolate Matcha": {"category": "Matcha", "price": 269.00, "stock": 500},
+        "Chocolate Espresso Matcha": {"category": "Matcha", "price": 299.00, "stock": 500},
         
         # --- Packed Items & Tokens ---
         "Water Bottle (Custom MRP)": {"category": "Packed Items", "price": 20.00, "stock": 200},
