@@ -1023,8 +1023,31 @@ with st.sidebar.expander("🛠️ Hide/Show Menu Items", expanded=True):
             st.sidebar.error(f"Could not load item toggles: {e}")
         else:
             if all_items_res.data:
+                categories = sorted({
+                    item.get("category") or "General"
+                    for item in all_items_res.data
+                })
+                selected_category = st.sidebar.selectbox(
+                    "Filter by category",
+                    ["All categories", *categories],
+                    key="menu_visibility_category",
+                )
+                item_search = st.sidebar.text_input(
+                    "Search menu items",
+                    placeholder="Type an item name",
+                    key="menu_visibility_search",
+                ).strip().casefold()
+                visible_items = [
+                    item for item in all_items_res.data
+                    if (
+                        selected_category == "All categories"
+                        or (item.get("category") or "General") == selected_category
+                    )
+                    and item_search in item.get("name", "").casefold()
+                ]
+
                 current_category = None
-                for db_item in all_items_res.data:
+                for db_item in visible_items:
                     category = db_item.get("category") or "General"
                     if category != current_category:
                         current_category = category
@@ -1052,6 +1075,8 @@ with st.sidebar.expander("🛠️ Hide/Show Menu Items", expanded=True):
                         else:
                             fetch_menu_items.clear()
                             st.rerun()
+                if not visible_items:
+                    st.sidebar.info("No menu items match your filters.")
             else:
                 st.sidebar.info("No menu items found.")
     elif visibility_password:
