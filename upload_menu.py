@@ -118,6 +118,14 @@ MENU_ITEMS = {
         "Water Bottle (₹15)": 15.00,
         "Water Bottle (₹20)": 20.00,
     },
+    "Christmas Celebration": {
+        "Christmas Celebration with Roses (₹500)": 500.00,
+        "Christmas Celebration with Roses (₹200)": 200.00,
+    },
+    "New Year Celebration": {
+        "New Year Celebration with Roses (₹500)": 500.00,
+        "New Year Celebration with Roses (₹200)": 200.00,
+    },
 }
 
 new_menu_items = [
