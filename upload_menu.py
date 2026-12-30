@@ -133,7 +133,12 @@ new_menu_items = [
         "name": item_name,
         "category": category,
         "price": price,
-        "stock": 200,
+        "stock": 500 if category in {
+            "Hot Chocolate",
+            "Matcha",
+            "Christmas Celebration",
+            "New Year Celebration",
+        } else 200,
     }
     for category, items in MENU_ITEMS.items()
     for item_name, price in items.items()
