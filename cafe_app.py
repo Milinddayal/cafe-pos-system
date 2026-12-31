@@ -297,6 +297,7 @@ def fetch_fallback_menu():
         "Chocolate Coffee (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
         "Lavazza Gusto (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
         "Barista Aroma Intenso (Cold)": {"category": "Cold Coffee", "price": 129.00, "stock": 200},
+        "Iced Latte": {"category": "Cold Coffee", "price": 179.00, "stock": 500},
 
         # --- Hot Chocolate Section ---
         "Hot Chocolate": {"category": "Hot Chocolate", "price": 200.00, "stock": 500},
