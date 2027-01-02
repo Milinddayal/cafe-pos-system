@@ -349,6 +349,8 @@ def fetch_live_menu(sb: Client):
     for item in menu_items:
         item_name = item["name"]
         category = item.get("category") or "Uncategorized"
+        if item_name == "Shanghai Rice":
+            category = "Rice"
         live_menu[item_name] = {
             "category": category,
             "price": float(item["price"]),
@@ -1523,11 +1525,11 @@ elif st.session_state.active_portal == "🔑 Admin Management Login":
                 col_f1, col_f2 = st.columns(2)
                 with col_f1:
                     new_item_name = st.text_input("Item Name (e.g., Cold Brew Coffee)")
-                    new_item_cat = st.selectbox("Category", ["Burgers", "Sides", "Snacks", "Beverages", "Desserts", "Christmas Celebration", "New Year Celebration"])
+                    new_item_cat = st.selectbox("Category", ["Burgers", "Sides", "Snacks", "Beverages", "Desserts", "Rice", "Christmas Celebration", "New Year Celebration"])
                     new_item_price = st.number_input("Price (₹)", min_value=1.0, value=150.0)
                 with col_f2:
                     initial_stock = st.number_input("Initial Stock Quantity", min_value=1, value=50)
-                    new_item_icon = st.selectbox("Emoji Icon", ["🍔", "🍟", "☕", "🥤", "🥐", "🍦", "🍕", "🥪", "🍰", "🍵", "🍩", "🌮", "🎄", "🎉"])
+                    new_item_icon = st.selectbox("Emoji Icon", ["🍔", "🍟", "☕", "🥤", "🥐", "🍦", "🍕", "🥪", "🍰", "🍵", "🍩", "🌮", "🍚", "🎄", "🎉"])
                 
                 submit_btn = st.form_submit_button("➕ Add Item to Cloud Database")
                 
@@ -1559,13 +1561,13 @@ elif st.session_state.active_portal == "🔑 Admin Management Login":
                     col_e1, col_e2 = st.columns(2)
                     with col_e1:
                         edited_name = st.text_input("Item Name", value=selected_edit_item)
-                        categories_list = ["Burgers", "Sides", "Snacks", "Beverages", "Desserts", "Christmas Celebration", "New Year Celebration"]
+                        categories_list = ["Burgers", "Sides", "Snacks", "Beverages", "Desserts", "Rice", "Christmas Celebration", "New Year Celebration"]
                         cat_index = categories_list.index(current_data["category"]) if current_data["category"] in categories_list else 0
                         edited_cat = st.selectbox("Category", categories_list, index=cat_index)
                         edited_price = st.number_input("Price (₹)", min_value=1.0, value=float(current_data["price"]))
                     with col_e2:
                         edited_stock = st.number_input("Stock Quantity", min_value=0, value=int(current_data["stock"]))
-                        icons_list = ["🍔", "🍟", "☕", "🥤", "🥐", "🍦", "🍕", "🥪", "🍰", "🍵", "🍩", "🌮", "💧", "🧀", "🍜", "🍽️", "🎄", "🎉"]
+                        icons_list = ["🍔", "🍟", "☕", "🥤", "🥐", "🍦", "🍕", "🥪", "🍰", "🍵", "🍩", "🌮", "💧", "🧀", "🍜", "🍚", "🍽️", "🎄", "🎉"]
                         icon_index = icons_list.index(current_data["icon"]) if current_data.get("icon") in icons_list else 0
                         edited_icon = st.selectbox("Emoji Icon", icons_list, index=icon_index)
                     
