@@ -123,7 +123,7 @@ def get_smart_icon(category_name):
         "Fresh Juices": "🧃",
         "Starters": "🥟",
         "Meals": "🥣",
-        "Chinese": "🍚",
+        "Rice": "🍚",
         "Christmas Celebration": "🎄",
         "New Year Celebration": "🎉"
     }
@@ -326,8 +326,8 @@ def fetch_fallback_menu():
         "New Year Celebration with Roses (₹500)": {"category": "New Year Celebration", "price": 500.00, "stock": 500},
         "New Year Celebration with Roses (₹200)": {"category": "New Year Celebration", "price": 200.00, "stock": 500},
 
-        # --- Chinese Section ---
-        "Shanghai Rice": {"category": "Chinese", "price": 219.00, "stock": 500},
+        # --- Rice Section ---
+        "Shanghai Rice": {"category": "Rice", "price": 219.00, "stock": 500},
 
         # --- Bring Your Own Bag Section ---
         "Bring Your Own Bag": {"category": "Bring Your Own Bag", "price": 169.00, "stock": 500}

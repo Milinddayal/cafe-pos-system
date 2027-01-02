@@ -126,7 +126,7 @@ MENU_ITEMS = {
         "New Year Celebration with Roses (₹500)": 500.00,
         "New Year Celebration with Roses (₹200)": 200.00,
     },
-    "Chinese": {
+    "Rice": {
         "Shanghai Rice": 219.00,
     },
 }
@@ -141,7 +141,7 @@ new_menu_items = [
             "Matcha",
             "Christmas Celebration",
             "New Year Celebration",
-            "Chinese",
+            "Rice",
         } else 200,
     }
     for category, items in MENU_ITEMS.items()
